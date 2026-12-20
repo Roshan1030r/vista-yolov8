@@ -1,0 +1,194 @@
+.about__grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: 48px;
+}
+
+.about__title {
+  text-align: left;
+}
+
+.about__desc {
+  font-size: 1.04rem;
+  color: var(--text-secondary);
+  line-height: 1.72;
+  margin-bottom: 28px;
+}
+
+.about__pillars {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.about__pillar {
+  padding: 16px 18px;
+  border-radius: 14px;
+  background: rgba(27, 41, 64, 0.52);
+  border: 1px solid rgba(148, 163, 184, 0.14);
+}
+
+.about__pillar-head {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-family: var(--font-display);
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 6px;
+}
+
+.about__pillar-icon {
+  color: var(--accent-secondary);
+}
+
+.about__pillar-text {
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+/* Futuristic Architecture Visual Card */
+.arch-panel {
+  padding: 28px;
+  position: relative;
+  overflow: hidden;
+}
+
+.arch-panel__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 16px;
+  margin-bottom: 22px;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.14);
+}
+
+.arch-panel__title {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #e2e8f0;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.arch-panel__chip {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  padding: 4px 10px;
+  border-radius: 99px;
+  background: rgba(40, 120, 240, 0.16);
+  border: 1px solid rgba(40, 120, 240, 0.35);
+  color: #7dd3fc;
+}
+
+.arch-flow {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.arch-node {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: rgba(11, 20, 38, 0.72);
+  border: 1px solid rgba(40, 120, 240, 0.22);
+}
+
+.arch-node__left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.arch-node__icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(40, 120, 240, 0.16);
+  color: var(--accent-secondary);
+}
+
+.arch-node__name {
+  font-family: var(--font-display);
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.arch-node__sub {
+  font-size: 0.76rem;
+  color: var(--text-secondary);
+}
+
+.arch-node__meta {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: #60a5fa;
+  white-space: nowrap;
+}
+
+.arch-branches {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.arch-branch {
+  padding: 14px;
+  border-radius: 12px;
+  background: rgba(11, 20, 38, 0.8);
+  border: 1px solid rgba(0, 180, 255, 0.28);
+}
+
+.arch-branch--safety {
+  border-color: rgba(16, 185, 129, 0.34);
+}
+
+.arch-branch__title {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--accent-secondary);
+  margin-bottom: 4px;
+}
+
+.arch-branch--safety .arch-branch__title {
+  color: #34d399;
+}
+
+.arch-branch__text {
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+  line-height: 1.48;
+}
+
+.arch-connector-down {
+  display: flex;
+  justify-content: center;
+  color: rgba(0, 180, 255, 0.65);
+}
+
+@media (max-width: 980px) {
+  .about__grid {
+    grid-template-columns: 1fr;
+    gap: 34px;
+  }
+}
+
+@media (max-width: 580px) {
+  .about__pillars,
+  .arch-branches {
+    grid-template-columns: 1fr;
+  }
+}

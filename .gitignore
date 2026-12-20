@@ -1,0 +1,26 @@
+# Dependencies & build output
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.local
+*.log
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.vercel/
+Ultralytics/
+
+# Local runtime media & SQLite caches (keep trained YOLOv8 100-epoch .pt weights tracked!)
+backend/data/
+backend/models/hemletYoloV8_25epochs.pt
+
+# OS & editor files
+.DS_Store
+Thumbs.db

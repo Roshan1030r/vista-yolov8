@@ -1,0 +1,55 @@
+:root {
+  /* Core Palette */
+  --bg-primary: #0b1426;
+  --bg-deep: #070e1c;
+  --bg-surface: #1b2940;
+  --bg-surface-glass: rgba(27, 41, 64, 0.64);
+  --bg-surface-hover: rgba(31, 48, 76, 0.85);
+  --bg-nav: rgba(11, 20, 38, 0.82);
+
+  /* Accents */
+  --accent-primary: #2878f0;
+  --accent-primary-hover: #3b88ff;
+  --accent-secondary: #00b4ff;
+  --accent-soft: rgba(40, 120, 240, 0.14);
+  --accent-border: rgba(40, 120, 240, 0.34);
+
+  /* Status Colors */
+  --status-normal: #10b981;
+  --status-normal-soft: rgba(16, 185, 129, 0.16);
+  --status-alert: #ef4444;
+  --status-alert-soft: rgba(239, 68, 68, 0.16);
+  --status-warn: #f59e0b;
+
+  /* Text */
+  --text-primary: #ffffff;
+  --text-secondary: #94a3b8;
+  --text-muted: #6e82a0;
+
+  /* Borders & Lines */
+  --border-subtle: rgba(148, 163, 184, 0.14);
+  --border-glass: rgba(255, 255, 255, 0.08);
+
+  /* Typography */
+  --font-display: 'Space Grotesk', 'Inter', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Radii */
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 16px;
+  --radius-xl: 18px;
+  --radius-pill: 9999px;
+
+  /* Shadows & Glows */
+  --shadow-card: 0 20px 45px -18px rgba(3, 8, 20, 0.72);
+  --shadow-glow: 0 0 28px rgba(40, 120, 240, 0.28);
+  --shadow-glow-strong: 0 8px 30px rgba(40, 120, 240, 0.42);
+  --shadow-cyan-glow: 0 0 24px rgba(0, 180, 255, 0.22);
+
+  /* Layout */
+  --container-max: 1220px;
+  --nav-height: 76px;
+  --transition-base: 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}

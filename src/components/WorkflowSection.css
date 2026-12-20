@@ -1,0 +1,108 @@
+.workflow__track {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.workflow__connector {
+  position: absolute;
+  top: 52px;
+  left: 11%;
+  right: 11%;
+  height: 2px;
+  background: linear-gradient(
+    90deg,
+    rgba(40, 120, 240, 0.25),
+    rgba(0, 180, 255, 0.85),
+    rgba(40, 120, 240, 0.25)
+  );
+  box-shadow: 0 0 16px rgba(0, 180, 255, 0.45);
+  z-index: 0;
+}
+
+.workflow__card {
+  position: relative;
+  z-index: 1;
+  padding: 28px 22px 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.workflow__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.workflow__icon-box {
+  width: 50px;
+  height: 50px;
+  border-radius: 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, rgba(40, 120, 240, 0.22), rgba(0, 180, 255, 0.14));
+  border: 1px solid rgba(0, 180, 255, 0.42);
+  color: var(--accent-secondary);
+  box-shadow: 0 0 20px rgba(0, 180, 255, 0.2);
+}
+
+.workflow__num {
+  font-family: var(--font-display);
+  font-size: 1.55rem;
+  font-weight: 800;
+  color: rgba(148, 163, 184, 0.36);
+  letter-spacing: -0.02em;
+}
+
+.workflow__tag {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: #60a5fa;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.workflow__title {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  color: #ffffff;
+}
+
+.workflow__desc {
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+@media (max-width: 1024px) {
+  .workflow__track {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .workflow__connector {
+    display: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .workflow__track {
+    grid-template-columns: 1fr;
+    padding-left: 22px;
+  }
+
+  .workflow__track::before {
+    content: '';
+    position: absolute;
+    left: 6px;
+    top: 24px;
+    bottom: 24px;
+    width: 2px;
+    background: linear-gradient(180deg, var(--accent-primary), var(--accent-secondary));
+    box-shadow: 0 0 12px rgba(0, 180, 255, 0.45);
+  }
+}

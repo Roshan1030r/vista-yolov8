@@ -1,0 +1,109 @@
+.tech-integration-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 22px 26px;
+  margin-bottom: 34px;
+  border-radius: 16px;
+  background: rgba(16, 28, 50, 0.72);
+  border: 1px solid rgba(40, 120, 240, 0.25);
+  box-shadow: 0 12px 30px rgba(3, 8, 20, 0.45);
+}
+
+.tech-integration-box__label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--accent-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 6px;
+}
+
+.tech-integration-box__text {
+  font-size: 0.94rem;
+  color: var(--text-secondary);
+  line-height: 1.65;
+}
+
+.tech-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.tech-card {
+  padding: 24px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.tech-card__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.tech-card__badge {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  background: rgba(40, 120, 240, 0.14);
+  border: 1px solid rgba(40, 120, 240, 0.34);
+  color: #ffffff;
+  box-shadow: inset 0 0 14px rgba(0, 180, 255, 0.14);
+}
+
+.tech-card__role {
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  color: #7dd3fc;
+  background: rgba(0, 180, 255, 0.1);
+  border: 1px solid rgba(0, 180, 255, 0.22);
+  padding: 3px 8px;
+  border-radius: 99px;
+  text-align: right;
+}
+
+.tech-card__name {
+  font-family: var(--font-display);
+  font-size: 1.12rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.tech-card__desc {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  line-height: 1.58;
+}
+
+@media (max-width: 1080px) {
+  .tech-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 680px) {
+  .tech-integration-box {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .tech-grid {
+    grid-template-columns: 1fr;
+  }
+}
